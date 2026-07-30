@@ -1,0 +1,13 @@
+{
+  "subdomain": "lumibot",
+  "domain": "thedev.me",
+  "email_or_discord": "ghostvuong@gmail.com",
+  "github_username": "ArtyormSatori",
+  "description": "Development Context Bot",
+
+  "records": {
+    "NS":    ["daisy.ns.cloudflare.com", "oswald.ns.cloudflare.com", "bristol.ns.cloudflare.com", "gerardo.ns.cloudflare.com"],
+   },
+
+  "proxied": true
+}
